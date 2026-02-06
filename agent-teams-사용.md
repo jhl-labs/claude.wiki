@@ -5,3 +5,5 @@
 <img width="758" height="545" alt="image" src="https://github.com/user-attachments/assets/babf56dc-b24e-4c3f-9a29-f49a22e06298" />
 
 <img width="1385" height="479" alt="image" src="https://github.com/user-attachments/assets/f5a35436-c887-4879-bd1f-3d08106a014b" />
+
+PC 성능 문제로 튕김.  (OOM Killed)
