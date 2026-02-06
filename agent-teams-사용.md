@@ -22,3 +22,7 @@ PC 성능 문제로 튕김.  (OOM Killed)
 
 <img width="1305" height="834" alt="image" src="https://github.com/user-attachments/assets/266a9957-fd1f-4a50-bc21-44be5ebeeb84" />
 
+밥먹먹고 다녀왔는데도..
+
+<img width="1506" height="896" alt="image" src="https://github.com/user-attachments/assets/476f4d71-fd81-475c-8393-5a92946e2ef5" />
+
