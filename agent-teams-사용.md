@@ -18,4 +18,7 @@ PC 성능 문제로 튕김.  (OOM Killed)
 
 <img width="1698" height="910" alt="image" src="https://github.com/user-attachments/assets/1a68ef12-d5ad-495e-95f7-f9a1d2df4bc2" />
 
+보안 문제가 많다고 하네요 ㅠㅠ 
+
+<img width="1305" height="834" alt="image" src="https://github.com/user-attachments/assets/266a9957-fd1f-4a50-bc21-44be5ebeeb84" />
 
