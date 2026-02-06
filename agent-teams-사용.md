@@ -7,3 +7,14 @@
 <img width="1385" height="479" alt="image" src="https://github.com/user-attachments/assets/f5a35436-c887-4879-bd1f-3d08106a014b" />
 
 PC 성능 문제로 튕김.  (OOM Killed)
+
+다시 이어서 진행시킴..
+
+<img width="1113" height="360" alt="image" src="https://github.com/user-attachments/assets/e2a43c55-a280-4973-970b-b2b4ad6644d0" />
+
+<img width="1852" height="761" alt="image" src="https://github.com/user-attachments/assets/8293cb84-f839-48c8-b1fb-797c1c4815dc" />
+
+<img width="1698" height="910" alt="image" src="https://github.com/user-attachments/assets/1a68ef12-d5ad-495e-95f7-f9a1d2df4bc2" />
+
+
+<img width="1662" height="691" alt="image" src="https://github.com/user-attachments/assets/88567a43-1a47-4003-a104-3c53cff937ca" />
